@@ -10,6 +10,6 @@ This repository is used for:
 
 ## Contents
 
-```text
-//TODO:
-```
+### [General Concepts](01_General_Concepts/)
+
+- [AI Fluency](01_General_Concepts/01_AI_Fluency.md) — 3 modes of engagement, 4D framework, effective prompting, and discernment
