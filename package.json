@@ -1,0 +1,9 @@
+{
+  "name": "claude",
+  "version": "1.0.0",
+  "description": "Notes, tips related to working with Claude and Anthropic",
+  "license": "MIT",
+  "devDependencies": {
+    "prettier": "^3.8.4"
+  }
+}
